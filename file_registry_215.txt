@@ -1,0 +1,6 @@
+# Data file generated on 2020-01-28
+# File ID: 215
+# Configuration data
+status=active
+version=2.2
+entries=3481

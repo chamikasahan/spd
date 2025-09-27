@@ -1,0 +1,6 @@
+# Data file generated on 2020-02-03
+# File ID: 691
+# Configuration data
+status=active
+version=1.2
+entries=7739

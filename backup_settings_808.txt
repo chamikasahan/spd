@@ -1,0 +1,6 @@
+# Data file generated on 2020-01-27
+# File ID: 808
+# Configuration data
+status=active
+version=4.6
+entries=1153

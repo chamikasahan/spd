@@ -1,0 +1,6 @@
+# Data file generated on 2020-01-03
+# File ID: 775
+# Configuration data
+status=active
+version=5.7
+entries=8132
